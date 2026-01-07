@@ -4,6 +4,7 @@ Random Unstructured To-Do List
       Oscar had IMPs talk first on two separate computers on the same wifi network, and then through a VPN WebSocket thing.  They both worked, though the latter was slow.
 - [ ] Build MIT-DMS, AI, ML with correct host numbers.  (Use historical CONFIG as is?)
 - [ ] Implement the Dynamic Modeling FI hardware.  Optional, but "nice"; maybe allow building original DM config.
+- [ ] Figure out how to make ITS reconnect/reset the IMP interface.
 - [ ] WAITS stop-gap: dial into terminal lines via ncpd.
 - [ ] Continue working on WAITS networking.
 - [ ] Decode data sent by IMPs to NCC (host 5).
