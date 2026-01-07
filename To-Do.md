@@ -7,5 +7,8 @@ Random Unstructured To-Do List
 - [ ] Continue working on WAITS networking.
 - [ ] Decode data sent by IMPs to NCC (host 5).
 - [ ] Try to get BBN-A and B online.
+- [ ] Try to get TOPS-20AN online.
+- [ ] Continue working on Network Unix.  A start was made here: https://github.com/NCommander/network-unix-v6
+- [ ] Try to get ELF online.
 - [ ] Poke the Multics people.
 - [ ] Make a TIP emulator as per http://www.bitsavers.org/pdf/bbn/tip/ADA014398_Users_Guide_to_the_Terminal_IMP_Aug75.pdf
