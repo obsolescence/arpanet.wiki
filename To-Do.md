@@ -18,7 +18,7 @@ Many of these are long term, vague ideas.
 - [ ] Reduce IMP processor load.
 - [ ] WAITS stop-gap: dial into terminal lines via ncpd.
 - [ ] Continue working on WAITS networking.
-- [ ] Decode data sent by IMPs to NCC (host 5).
+- [x] Decode data sent by IMPs to NCC (host 5).
 - [ ] Try to get BBN-A and B online, i.e KA10 TENEX.
 - [ ] Try to get TOPS-20AN online.
 - [ ] Try to get SUMEX-AIM online, i.e. KI10 TENEX.
