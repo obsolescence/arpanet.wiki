@@ -1,7 +1,13 @@
-Random Unstructured To-Do List
+Random Unstructured To-Do List.
+
+Many of these are long term, vague ideas.
 
 - [x] Test "long distance" IMP modem lines.
       Oscar had IMPs talk first on two separate computers on the same wifi network, and then through a VPN WebSocket thing.  They both worked, though the latter was slow.
+- [x] Assemble IMP software version 3050 from 1973.
+      The Perl assembler works fine.  Just ensure the line endings are LF, not CRLF.
+- [ ] Assemble IMP software version 3147 from 1974.
+- [ ] OCR, assemble, make emulator for IMP software from 1982.
 - [ ] Build MIT-DMS, AI, ML with correct host numbers.  (Use historical CONFIG as is?)
       Also with correct TELNET banners.
 - [ ] Implement the Dynamic Modeling FI hardware.  Optional, but "nice"; maybe allow building original DM config.
