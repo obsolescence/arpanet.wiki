@@ -8,6 +8,7 @@ Many of these are long term, vague ideas.
       The Perl assembler works fine.  Just ensure the line endings are LF, not CRLF.
 - [ ] Assemble IMP software version 3147 from 1974.
 - [ ] OCR, assemble, make emulator for IMP software from 1982.
+- [ ] Try the IMP software without the "modem five" patch.
 - [ ] Build MIT-DMS, AI, ML with correct host numbers.  (Use historical CONFIG as is?)
       Also with correct TELNET banners.
 - [ ] Implement the Dynamic Modeling FI hardware.  Optional, but "nice"; maybe allow building original DM config.
