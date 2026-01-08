@@ -12,6 +12,7 @@ Many of these are long term, vague ideas.
 - [x] Fix bug in H316 emulator with regards to IMP host port 3, maybe also 4.
 - [ ] Build MIT-DMS, AI, ML with correct host numbers.  (Use historical CONFIG as is?)
       Also with correct TELNET banners.
+      See https://github.com/PDP-10/its/issues/1323
 - [ ] Implement the Dynamic Modeling FI hardware.  Optional, but "nice"; maybe allow building original DM config.
 - [ ] Figure out how to make ITS reconnect/reset the IMP interface.
 - [ ] Why is the ITS starting point time sensitive?
