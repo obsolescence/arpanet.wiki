@@ -8,7 +8,7 @@ Many of these are long term, vague ideas.
       The Perl assembler works fine.  Just ensure the line endings are LF, not CRLF.
 - [ ] Assemble IMP software version 3147 from 1974.
 - [ ] OCR, assemble, make emulator for IMP software from 1982.
-- [ ] Try the IMP software without the "modem five" patch.
+- [x] Try the IMP software without the "modem five" patch.  Result: works fine, at least as long as there are less than five modems.
 - [ ] Build MIT-DMS, AI, ML with correct host numbers.  (Use historical CONFIG as is?)
       Also with correct TELNET banners.
 - [ ] Implement the Dynamic Modeling FI hardware.  Optional, but "nice"; maybe allow building original DM config.
@@ -16,7 +16,7 @@ Many of these are long term, vague ideas.
 - [ ] Why is the ITS starting point time sensitive?
 - [ ] Datacomputer emulator for making MIT-DMS SURVEY work.
 - [ ] Reduce IMP processor load.
-- [ ] WAITS stop-gap: dial into terminal lines via ncpd.
+- [x] WAITS stop-gap: dial into terminal lines via ncpd.
 - [ ] Continue working on WAITS networking.
 - [x] Decode data sent by IMPs to NCC (host 5).
 - [ ] Try to get BBN-A and B online, i.e KA10 TENEX.
