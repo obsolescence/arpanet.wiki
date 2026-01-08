@@ -9,6 +9,7 @@ Many of these are long term, vague ideas.
 - [ ] Assemble IMP software version 3147 from 1974.
 - [ ] OCR, assemble, make emulator for IMP software from 1982.
 - [x] Try the IMP software without the "modem five" patch.  Result: works fine, at least as long as there are less than five modems.
+- [x] Fix bug in H316 emulator with regards to host port 3, maybe also 4.
 - [ ] Build MIT-DMS, AI, ML with correct host numbers.  (Use historical CONFIG as is?)
       Also with correct TELNET banners.
 - [ ] Implement the Dynamic Modeling FI hardware.  Optional, but "nice"; maybe allow building original DM config.
