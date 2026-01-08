@@ -17,7 +17,7 @@ Many of these are long term, vague ideas.
 - [ ] Why is the ITS starting point time sensitive?
 - [ ] Datacomputer emulator for making MIT-DMS SURVEY work.
 - [ ] Reduce IMP processor load.
-- [x] WAITS stop-gap: dial into terminal lines via ncpd.
+- [x] WAITS stop-gap: dial into ~~terminal lines~~ console via ncpd.
 - [ ] Continue working on WAITS networking.
 - [x] Decode data sent by IMPs to NCC (host 5).
 - [ ] Try to get BBN-A and B online, i.e KA10 TENEX.
