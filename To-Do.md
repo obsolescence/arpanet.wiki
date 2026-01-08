@@ -14,7 +14,8 @@ Many of these are long term, vague ideas.
       Also with correct TELNET banners.
       See https://github.com/PDP-10/its/issues/1323
 - [ ] Implement the Dynamic Modeling FI hardware.  Optional, but "nice"; maybe allow building original DM config.
-- [ ] Figure out how to make ITS reconnect/reset the IMP interface.
+- [x] Figure out how to make ITS reconnect/reset the IMP interface.
+      Done from LOCK by typing NET.
 - [ ] Why is the ITS starting point time sensitive?
 - [ ] Datacomputer emulator for making MIT-DMS SURVEY work.
 - [ ] Reduce IMP processor load.
