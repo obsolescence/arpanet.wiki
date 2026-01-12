@@ -17,6 +17,7 @@ Many of these are long term, vague ideas.
 - [ ] Allow outside IMPs to connect to the network.
 - [x] Figure out how to make ITS reconnect/reset the IMP interface.
       Done from LOCK by typing NET.
+- [ ] Figure out how to make ITS _really_ reset the IMP interface.
 - [ ] Why is the ITS starting point time sensitive?
 - [ ] Datacomputer emulator for making MIT-DMS SURVEY work.
 - [ ] Reduce IMP processor load.
