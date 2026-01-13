@@ -8,3 +8,6 @@ https://www.rfc-editor.org/rfc/rfc101.html
 
 Thompson's PDP-10 list at https://sites.google.com/site/mthompsonorg/Home/pdp-10/pdp-10-serial-numbers has a system diagram; indeed there are two processors.  I believe the picture is from https://wwcm.synology.me/pdf/PDP-10%20Promotional%20Folder%2011%20-%20Know%20who's%20got%20PDP-10s%20on%20campus.pdf
 <img width="1163" height="674" alt="image" src="https://github.com/user-attachments/assets/20b7d1e2-ab03-4479-a202-35010209dd23" />
+
+This says "The early facilities at Utah included two PDP-10 computers, one of which used the TENEX multi-access system, while the other remained a single access computer."
+https://ohiostate.pressbooks.pub/graphicshistory/chapter/4-3-university-of-utah/
