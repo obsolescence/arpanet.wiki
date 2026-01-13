@@ -9,11 +9,11 @@ https://www.rfc-editor.org/rfc/rfc101.html
 RFC 193 from July 1971 says "Our tests with UTAH were pre-TENEX.  TENEX is currently being installed at UTAH."
 https://www.rfc-editor.org/rfc/pdfrfc/rfc193.txt.pdf
 
-Several "Network Host Status" RFC records the Utah host being down, but RFC 298 from February 1972 says it's up.
-https://www.rfc-editor.org/rfc/rfc298.html
-
 RFC 214 from August 1972 says "TENEX being installed."
 https://www.rfc-editor.org/rfc/rfc214.html
+
+Several "Network Host Status" RFC records the Utah host being down, but RFC 298 from February 1972 says it's up.
+https://www.rfc-editor.org/rfc/rfc298.html
 
 Graphical Man/Machine Communication - Semi-Annual Technical Report covering January-May 1971 says "During this period, the decision was made to upgrade the PDP10 computing system through the addition of TENEX software and paging hardware.  The first changes in the system will begin in June with TENEX installation expected in July."
 https://collections.lib.utah.edu/dl_files/1a/c0/1ac011f589693acff65d78faf6d90c442419a322.pdf
