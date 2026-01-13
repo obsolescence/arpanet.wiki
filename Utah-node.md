@@ -9,6 +9,9 @@ https://www.rfc-editor.org/rfc/rfc101.html
 RFC 193 from July 1971 says "Our tests with UTAH were pre-TENEX.  TENEX is currently being installed at UTAH."
 https://www.rfc-editor.org/rfc/pdfrfc/rfc193.txt.pdf
 
+Several "Network Host Status" RFC records the Utah host being down, but RFC 298 from February 1972 says it's up.
+https://www.rfc-editor.org/rfc/rfc298.html
+
 RFC 214 from August 1972 says "TENEX being installed."
 https://www.rfc-editor.org/rfc/rfc214.html
 
