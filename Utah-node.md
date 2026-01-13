@@ -1,0 +1,10 @@
+Some notes about the Utah node
+
+RFC 15 from September 1969 says Utah added UUO's for networking.  That seems to imply use of the TOPS-10 operating system.  It also says it was a dual PDP-10.  (Unclear whether single system with two processors, or two separate systems.)
+https://www.rfc-editor.org/rfc/pdfrfc/rfc15.txt.pdf
+
+RFC 101 from February 1971 says the "PDP-10/50 probably going to be running TENEX in the fall."
+https://www.rfc-editor.org/rfc/rfc101.html
+
+Thompson's PDP-10 list at https://sites.google.com/site/mthompsonorg/Home/pdp-10/pdp-10-serial-numbers has a system diagram; indeed there are two processors.
+<img width="1163" height="674" alt="image" src="https://github.com/user-attachments/assets/20b7d1e2-ab03-4479-a202-35010209dd23" />
