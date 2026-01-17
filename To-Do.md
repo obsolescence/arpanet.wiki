@@ -14,7 +14,7 @@ Many of these are long term, vague ideas.
       Also with correct TELNET banners.
       See https://github.com/PDP-10/its/issues/1323
 - [ ] Implement the Dynamic Modeling FI hardware.  Optional, but "nice"; maybe allow building original DM config.
-- [ ] Allow outside IMPs to connect to the network.
+- [x] Allow outside IMPs to connect to the network.
 - [x] Figure out how to make ITS reconnect/reset the IMP interface.
       Done from LOCK by typing NET.
 - [ ] Figure out how to make ITS _really_ reset the IMP interface.
@@ -24,7 +24,7 @@ Many of these are long term, vague ideas.
 - [x] WAITS stop-gap: dial into ~~terminal lines~~ console via ncpd.
 - [ ] Continue working on WAITS networking.
 - [x] Decode data sent by IMPs to NCC (host 5).
-- [ ] Try to get BBN-A and B online, i.e KA10 TENEX.
+- [ ] Try to get BBN-A and B online, i.e KA10 TENEX.  https://github.com/larsbrinkhoff/bbn-tenex
 - [ ] Try to get TOPS-20AN online.
 - [ ] Try to get SUMEX-AIM online, i.e. KI10 TENEX.
 - [ ] Continue working on Network Unix.  A start was made here: https://github.com/NCommander/network-unix-v6
