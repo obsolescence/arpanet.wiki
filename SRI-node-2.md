@@ -1,1 +1,1 @@
-Then Stanford Research Instiute, now SRI Inc.  Engelbart's Augment Research Center joined the network as a 940, and was later updated to a TENEX.
+Then Stanford Research Instiute, now SRI International.  Engelbart's Augment Research Center joined the network as a 940, and was later updated to a TENEX.
