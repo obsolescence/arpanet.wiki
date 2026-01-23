@@ -2,5 +2,5 @@ University of California Santa Barbara was node 3 in the first ARANET deployment
 
 UCSB was the first 360 host on the ARPANET and thus made the first IMP interface for IBM hardware.  Apparently subsequent 360 sites bought their IMP interfaces from UCSB.
 
-Manual for OLS: http://www.bitsavers.org/pdf/univOfCalSantaBarbara/UCSB_On_Line_System_Jan71.pdf
+Manual for OLS: http://www.bitsavers.org/pdf/univOfCalSantaBarbara/UCSB_On_Line_System_Jan71.pdf  
 How UCSB got to be an ARPAnet node: https://jeweledplatypus.org/news/text/ucsbnet.html
