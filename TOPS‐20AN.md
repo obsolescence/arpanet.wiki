@@ -11,8 +11,8 @@ https://pdp-10.trailing-edge.com/mit_emacs_170_teco_1220/01/info/jsys.manual.htm
 
 ### Code
 https://pdp-10.trailing-edge.com/BB-4170G-SM/  
-https://pdp-10.trailing-edge.com/BB-5254D-BM/  
-https://pdp-10.trailing-edge.com/BB-5255D-BM/  
-https://pdp-10.trailing-edge.com/BB-J711A-BM/  
-https://pdp-10.trailing-edge.com/BB-J712A-BM/  
+https://pdp-10.trailing-edge.com/BB-5254D-BM/  TOPS-20 AN v4 installation tape  
+https://pdp-10.trailing-edge.com/BB-5255D-BM/  TOPS-20 AN v4 distribution tape 1/2  
+https://pdp-10.trailing-edge.com/BB-J711A-BM/  TOPS-20 AN v4 distribution tape 2/2  
+https://pdp-10.trailing-edge.com/BB-J712A-BM/  TOPS-20 AN 2020 v4 installation tape  
 https://pdp-10.trailing-edge.com/BB-J713A-BM/  
