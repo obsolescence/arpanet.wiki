@@ -1,6 +1,6 @@
 First order of business: what resources are there for TOPS-20AN?
 
-Good search terms: tops20an, tops20-an, tops-20an, tops-20-an, netwrk.mac, impdv.mac.
+Good search terms: tops20an, tops20-an, tops-20an, netwrk.mac, impdv.mac.
 
 Good hunting grounds: bitsavers.org, pdp-10.trailing-edge.com
 
