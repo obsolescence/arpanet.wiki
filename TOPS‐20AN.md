@@ -4,6 +4,8 @@ Good search terms: tops20an, tops20-an, tops-20an, netwrk.mac, impdv.mac.
 
 Good hunting grounds: bitsavers.org, pdp-10.trailing-edge.com
 
+First get started running TOPS-20 V3A, V4, or V4.1.  On KS10 or KL10.  https://sky-visions.com/dec/tops20.shtml
+
 ### Information
 http://bitsavers.org/pdf/dec/spd/22.02.02_7810_TOPS-20AN_3A.pdf  
 https://www.rcsri.org/library/dec-pdp10/PDP10-Arpanet-Interface.pdf  
