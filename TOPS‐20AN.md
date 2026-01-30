@@ -11,3 +11,4 @@ https://pdp-10.trailing-edge.com/mit_emacs_170_teco_1220/01/info/jsys.manual.htm
 
 ### Code
 https://pdp-10.trailing-edge.com/BB-4170G-SM/  
+https://pdp-10.trailing-edge.com/BB-J713A-BM/  
