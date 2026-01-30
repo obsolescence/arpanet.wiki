@@ -1,0 +1,9 @@
+First order of business: what resources are there for TOPS-20AN?
+
+Good search terms: tops20an, tops20-an, tops-20an, tops-20-an, netwrk.mac, impdv.mac.
+
+Good hunting grounds: bitsavers.org, pdp-10.trailing-edge.com
+
+https://www.rcsri.org/library/dec-pdp10/PDP10-Arpanet-Interface.pdf
+https://pdp-10.trailing-edge.com/mit_emacs_170_teco_1220/01/info/jsys.manual.html
+https://pdp-10.trailing-edge.com/BB-4170G-SM/
