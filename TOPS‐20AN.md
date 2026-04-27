@@ -18,4 +18,4 @@ https://pdp-10.trailing-edge.com/BB-5254D-BM/  TOPS-20AN V4 installation tape
 https://pdp-10.trailing-edge.com/BB-5255D-BM/  TOPS-20AN V4 distribution tape 1/2  
 https://pdp-10.trailing-edge.com/BB-J711A-BM/  TOPS-20AN v4 distribution tape 2/2  
 https://pdp-10.trailing-edge.com/BB-J712A-BM/  TOPS-20AN 2020 V4 installation tape  
-https://pdp-10.trailing-edge.com/BB-J713A-BM/  
+https://pdp-10.trailing-edge.com/BB-J713A-BM/  Documentation for TOPS20 V4
