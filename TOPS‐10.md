@@ -12,3 +12,5 @@ Rugters
 CMU  
 AFAL (Air Force Avionics Lab)  
 LLL-MFE (Magnetic Fusion Energy Computer Center)  
+
+Don Provan's TOPS-10 TCP/IP code developed at LLL-MFE seems based on the earlier NCP code.  Furthermore, Bygg's TCP/IP for Stacken's KICKI is based on Provan's code.
