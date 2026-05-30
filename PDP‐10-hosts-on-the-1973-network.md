@@ -13,7 +13,7 @@ Source: https://www.rfc-editor.org/rfc/rfc597.html
 | 306   |  198    | MIT-ML       | Server           | ITS
 | 011   |  9      | HARV-10      | Server           | TOPS-10
 | 013   |  11     | SU-AI        | Server           | SAIL (WAITS)
-| 015   |  13     | CASE-10      | Server           | TENEX
+| 015   |  13     | CASE-10      | Server           | TENEX      | TOPS-10 in RFC 254, but not yet connected to the network
 | 016   |  14     | CMU-10B      | Server           | TOPS-10
 | 116   |  78     | CMU-10A      | Server           | TOPS-10
 | 017   |  15     | I4-TENEX     | limited Server   | TENEX
