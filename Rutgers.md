@@ -1,4 +1,4 @@
-https://scispace.com/pdf/the-history-of-artificial-intelligence-at-rutgers-foejeho67n.pdf has a few details of the Rugters site.
+https://scispace.com/pdf/the-history-of-artificial-intelligence-at-rutgers-foejeho67n.pdf has a few details of the Rutgers site.
 
 "As part of the DARPA grant, a TIP to the Arpanet was installed at Rutgers in 1973. This permitted us to access the ISI PDP-10 machines (and later the SUMEX-AIM machine), thus obtaining the needed cycles for MDS implementation and testing. The link to the Arpanet also had a strong impact on all our other Al projects. Even though direct support by DARPA for our Al research in the 1970s was not significant, the DARPA grant brought us into the Arpanet community and facilitated our contacts with ongoing development in the field. In 1974 the University installed a PDP-10 for support of our research. A year later it was linked to the Arpanet. Our research computer has been linked to the Arpanet continuously since that time, except for a one year period (in 1978) when we were off the net."
 
